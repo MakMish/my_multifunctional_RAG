@@ -5,7 +5,7 @@ An AI-powered multifunctional assistant built using **RAG, LLMs, Tool Calling, S
 
 ## 🎥 Project Demo
 
-[▶ Watch Full Demo Video](https://github.com/MakMish/my_multifunctional_RAG/blob/main/Streamlit%20-%20Google%20Chrome%202026-12-03%2013-31-47.mp4)
+[▶ Watch Full Demo Video](https://youtu.be/PZAc-s98zz4)
 
 ## 🚀 Features
 
