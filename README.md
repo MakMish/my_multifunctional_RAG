@@ -3,11 +3,9 @@
 
 An AI-powered multifunctional assistant built using **RAG, LLMs, Tool Calling, Streamlit, and PostgreSQL**. It can retrieve information from uploaded PDF documents, search the web for real-time answers, and interact with a PostgreSQL database through natural-language queries.
 
-## 🎥 Demo Video
+## 🎥 Project Demo
 
-[![Watch Demo](https://img.shields.io/badge/Watch-Demo%20Video-red?style=for-the-badge&logo=youtube)](DEMO_VIDEO_LINK_HERE)
-
-**Demo:** [Click here to watch the application demo](DEMO_VIDEO_LINK_HERE)
+[▶ Watch Full Demo Video](https://github.com/MakMish/my_multifunctional_RAG/blob/main/Streamlit%20-%20Google%20Chrome%202026-12-03%2013-31-47.mp4)
 
 ## 🚀 Features
 
